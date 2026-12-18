@@ -35,7 +35,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            assets/snake.svg?palette=github-dark&color_snake=#B69AFF&color_dots=#242033,#392B55,#654B96,#9272D1,#D1B5FF
+            assets/snake.svg?palette=github-dark&color_snake=#f0883e&color_dots=#2d333b,#135532,#1f7a3f,#2ea043,#56d364
 
       - name: Commit generated graphics
         env:
