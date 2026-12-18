@@ -2,7 +2,27 @@
 <title>Primary languages</title>
 <rect x="1" y="1" width="462" height="222" rx="15" fill="#151321" stroke="#493962"/>
 <text x="20" y="29" font-family="Arial, sans-serif" font-size="20" fill="#B69AFF" font-weight="700">Primary languages</text>
-<text x="20" y="49" font-family="Arial, sans-serif" font-size="12" fill="#C5BDD7" font-weight="400">Awaiting first workflow run</text>
+<text x="20" y="49" font-family="Arial, sans-serif" font-size="12" fill="#C5BDD7" font-weight="400">By original public repository count (not skill level)</text>
 <path d="M20 61H444" stroke="#392B55"/>
-<text x="20" y="112" font-family="Arial, sans-serif" font-size="14" fill="#C5BDD7" font-weight="400">Run GitHub Actions to generate live data.</text>
+<rect x="20" y="73" width="424" height="10" rx="5" fill="#302942"/>
+<rect x="20.00" y="73" width="127.20" height="10" fill="#B69AFF"/>
+<circle cx="25" cy="107" r="4" fill="#B69AFF"/>
+<text x="36" y="111" font-family="Arial, sans-serif" font-size="12" fill="#F0EAFF" font-weight="700">Blade</text>
+<text x="36" y="124" font-family="Arial, sans-serif" font-size="10" fill="#C5BDD7" font-weight="400">3 repo(s) · 30%</text>
+<rect x="147.20" y="73" width="84.80" height="10" fill="#7DCFFF"/>
+<circle cx="241" cy="107" r="4" fill="#7DCFFF"/>
+<text x="252" y="111" font-family="Arial, sans-serif" font-size="12" fill="#F0EAFF" font-weight="700">PHP</text>
+<text x="252" y="124" font-family="Arial, sans-serif" font-size="10" fill="#C5BDD7" font-weight="400">2 repo(s) · 20%</text>
+<rect x="232.00" y="73" width="84.80" height="10" fill="#97E4C7"/>
+<circle cx="25" cy="139" r="4" fill="#97E4C7"/>
+<text x="36" y="143" font-family="Arial, sans-serif" font-size="12" fill="#F0EAFF" font-weight="700">Dart</text>
+<text x="36" y="156" font-family="Arial, sans-serif" font-size="10" fill="#C5BDD7" font-weight="400">2 repo(s) · 20%</text>
+<rect x="316.80" y="73" width="84.80" height="10" fill="#F6C87B"/>
+<circle cx="241" cy="139" r="4" fill="#F6C87B"/>
+<text x="252" y="143" font-family="Arial, sans-serif" font-size="12" fill="#F0EAFF" font-weight="700">HTML</text>
+<text x="252" y="156" font-family="Arial, sans-serif" font-size="10" fill="#C5BDD7" font-weight="400">2 repo(s) · 20%</text>
+<rect x="401.60" y="73" width="42.40" height="10" fill="#F58FB9"/>
+<circle cx="25" cy="171" r="4" fill="#F58FB9"/>
+<text x="36" y="175" font-family="Arial, sans-serif" font-size="12" fill="#F0EAFF" font-weight="700">Python</text>
+<text x="36" y="188" font-family="Arial, sans-serif" font-size="10" fill="#C5BDD7" font-weight="400">1 repo(s) · 10%</text>
 </svg>
