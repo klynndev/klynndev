@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="224" viewBox="0 0 464 224" role="img">
+<title>GitHub statistics</title>
+<rect x="1" y="1" width="462" height="222" rx="15" fill="#151321" stroke="#493962"/>
+<text x="20" y="29" font-family="Arial, sans-serif" font-size="20" fill="#B69AFF" font-weight="700">GitHub statistics</text>
+<text x="20" y="49" font-family="Arial, sans-serif" font-size="12" fill="#C5BDD7" font-weight="400">Awaiting first workflow run</text>
+<path d="M20 61H444" stroke="#392B55"/>
+<text x="20" y="112" font-family="Arial, sans-serif" font-size="14" fill="#C5BDD7" font-weight="400">Run GitHub Actions to generate live data.</text>
+</svg>
