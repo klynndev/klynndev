@@ -27,27 +27,30 @@ My long-term goal is to become a **Project Manager at a growing company**, combi
 
 <!-- These badges show technologies used, not a claimed proficiency level. -->
 
-**Languages**
-
-![PHP](https://img.shields.io/badge/PHP-191526?style=for-the-badge&logo=php&logoColor=B69AFF)
-![Java](https://img.shields.io/badge/Java-191526?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-191526?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-191526?style=for-the-badge&logo=python&logoColor=77B7ED)
-![Go](https://img.shields.io/badge/Go-191526?style=for-the-badge&logo=go&logoColor=00ADD8)
-![Dart](https://img.shields.io/badge/Dart-191526?style=for-the-badge&logo=dart&logoColor=71D5F3)
-
-**Web, API & mobile frameworks**
-
-![Laravel](https://img.shields.io/badge/Laravel-191526?style=for-the-badge&logo=laravel&logoColor=FF6B6B)
-![FastAPI](https://img.shields.io/badge/FastAPI-191526?style=for-the-badge&logo=fastapi&logoColor=59D7B4)
-![Flutter](https://img.shields.io/badge/Flutter-191526?style=for-the-badge&logo=flutter&logoColor=54C5F8)
-![React Native](https://img.shields.io/badge/React_Native-191526?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Databases & backend platform**
-
-![MySQL](https://img.shields.io/badge/MySQL-191526?style=for-the-badge&logo=mysql&logoColor=8BD5FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-191526?style=for-the-badge&logo=postgresql&logoColor=8BD5FF)
-![Supabase](https://img.shields.io/badge/Supabase-191526?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+<div align="center">
+  <p><strong>Languages</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/PHP-191526?style=for-the-badge&amp;logo=php&amp;logoColor=B69AFF" alt="PHP" />
+    <img src="https://img.shields.io/badge/Java-191526?style=for-the-badge" alt="Java" />
+    <img src="https://img.shields.io/badge/JavaScript-191526?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/Python-191526?style=for-the-badge&amp;logo=python&amp;logoColor=77B7ED" alt="Python" />
+    <img src="https://img.shields.io/badge/Go-191526?style=for-the-badge&amp;logo=go&amp;logoColor=00ADD8" alt="Go" />
+    <img src="https://img.shields.io/badge/Dart-191526?style=for-the-badge&amp;logo=dart&amp;logoColor=71D5F3" alt="Dart" />
+  </p>
+  <p><strong>Web, API &amp; mobile frameworks</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/Laravel-191526?style=for-the-badge&amp;logo=laravel&amp;logoColor=FF6B6B" alt="Laravel" />
+    <img src="https://img.shields.io/badge/FastAPI-191526?style=for-the-badge&amp;logo=fastapi&amp;logoColor=59D7B4" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/Flutter-191526?style=for-the-badge&amp;logo=flutter&amp;logoColor=54C5F8" alt="Flutter" />
+    <img src="https://img.shields.io/badge/React_Native-191526?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" />
+  </p>
+  <p><strong>Databases &amp; backend platform</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/MySQL-191526?style=for-the-badge&amp;logo=mysql&amp;logoColor=8BD5FF" alt="MySQL" />
+    <img src="https://img.shields.io/badge/PostgreSQL-191526?style=for-the-badge&amp;logo=postgresql&amp;logoColor=8BD5FF" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/Supabase-191526?style=for-the-badge&amp;logo=supabase&amp;logoColor=3ECF8E" alt="Supabase" />
+  </p>
+</div>
 
 ## Currently learning
 
@@ -85,8 +88,10 @@ My long-term goal is to become a **Project Manager at a growing company**, combi
 
 ## Connect with me
 
-[![Instagram](https://img.shields.io/badge/Instagram-191526?style=for-the-badge&logo=instagram&logoColor=FF89C3)](https://www.instagram.com/arfazulhilmi/)
-[![Email](https://img.shields.io/badge/Email-191526?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:arfazulhilmi2@gmail.com)
+<div align="center">
+  <a href="https://www.instagram.com/arfazulhilmi/"><img src="https://img.shields.io/badge/Instagram-191526?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF89C3" alt="Instagram" /></a>
+  <a href="mailto:arfazulhilmi2@gmail.com"><img src="https://img.shields.io/badge/Email-191526?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFFFFF" alt="Email" /></a>
+</div>
 
 ---
 
